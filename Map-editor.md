@@ -23,16 +23,16 @@ This is mostly just a brainstorm. There is no promise that such editor would eve
 
 It would be nice to add more relevant data to our current maps, in a computer-friendly and human-friendly way. Examples:
 
-    * [City names](https://github.com/mike-koch/ets2-mobile-route-advisor/pull/85#issuecomment-197113557).
-    * Country boundaries.
-    * Speed limit cameras.
-    * Gas stations (including gas price), repair shops, truck sellers, sleeping places, toll plazas, companies…
-    * Speed limit, direction (and maybe number of lanes) of each road.
+* [City names](https://github.com/mike-koch/ets2-mobile-route-advisor/pull/85#issuecomment-197113557).
+* Country boundaries.
+* Speed limit cameras.
+* Gas stations (including gas price), repair shops, truck sellers, sleeping places, toll plazas, companies…
+* Speed limit, direction (and maybe number of lanes) of each road.
 
 Having such data would allow for:
 
-    * Customizable features on map (letting the user choose what is shown and hidden).
-    * Path finding.
+* Customizable features on map (letting the user choose what is shown and hidden).
+* Path finding.
 
 Finally, an online editor could eventually make it easier to let players build an [ets2-mobile-route-advisor][]-friendly map of their mods.
 

@@ -1,1 +1,1 @@
-Welcome to the ets2-stuff wiki!
+You should probably read the [README.md](https://github.com/denilsonsa/ets2-stuff/blob/master/README.md) file instead.

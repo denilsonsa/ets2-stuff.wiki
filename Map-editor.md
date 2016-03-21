@@ -2,6 +2,8 @@
 
 This document aims to describe the features and challenges of building an online map editor for ETS2/ATS.
 
+This is mostly just a brainstorm. There is no promise that such editor would ever be built.
+
 ## Motivation
 
 [Extracting map data from the game itself is difficult](https://github.com/mike-koch/ets2-mobile-route-advisor/issues/77).
@@ -64,11 +66,18 @@ Finally, an online editor could eventually make it easier to let players build a
     * Even better if they can edit the map simultaneously.
 * History of changes.
     * Some kind of changelog should be stored, in order to audit the changes and maybe rollback them.
+* Logging in-game drivings.
+    * It would be great to have one of the [ets2-telemetry-server][] skins to log the in-game driving in order to later plot it on the map.
+    * An aggregate view of multiple drivings from several users might help drawing roads and fixing the coordinates.
 
 Essentially, our own version of <https://www.waze.com/editor/>
 
+## Overall
+
+It would be a very neat tool, but it would require a lot of work.
 
 [funbit-grab]: http://forum.scssoft.com/viewtopic.php?p=405122#p405122
 [funbit-mod]: http://forum.scssoft.com/viewtopic.php?p=430273#p430273
 [ets2-map]: https://github.com/nlhans/ets2-map
 [ets2-mobile-route-advisor]: https://github.com/mike-koch/ets2-mobile-route-advisor
+[ets2-telemetry-server]: https://github.com/Funbit/ets2-telemetry-server
